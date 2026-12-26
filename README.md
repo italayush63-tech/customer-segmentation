@@ -5,17 +5,18 @@ A web app that groups shoppers into five segments based on annual income and spe
 Live demo: https://customer-segmentationnn.streamlit.app/
 
 ![App screenshot](screenshot.png)
-Problem statement
+
+📖Problem statement
 
 Sending the same offer to every customer wastes money. Segmentation groups similar customers so a business can target each group differently.
 
-Features
+✨ Features
 
 Check a customer: enter income and spending score to see the segment, a marketing idea and the customer's position on a chart.
 Upload CSV: segment many customers at once and download the results.
 Segments overview: customer count and average income and spending for each group.
 
-How it works
+📂How it works
 
 Customer data is loaded and two features are selected: annual income and spending score.
 A K-Means model with 5 clusters groups similar customers.
@@ -35,7 +36,7 @@ Low income, high spending	Deals, combos and reward points
 Low income, low spending	Discounts and budget ranges
 Any medium group	Seasonal offers
 
-Tech stack
+🛠️ Tech Stack
 
 Purpose	Tool
 Language	Python
@@ -76,12 +77,12 @@ Only two features are used, so age and purchase history are ignored.
 The number of clusters is fixed at 5.
 Marketing ideas are simple rules, not learned from data.
 
-Future improvements
+🚀Future improvements
 
 Add age and gender as features.
 Compare K-Means with hierarchical clustering and DBSCAN.
 Report the silhouette score to measure cluster quality.
 
-Author
+👨‍💻Author
 
 Ayush Ital, B.Tech IT student

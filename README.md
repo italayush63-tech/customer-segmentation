@@ -4,7 +4,6 @@ A web app that groups shoppers into five segments based on annual income and spe
 
 Live demo: https://customer-segmentationnn.streamlit.app/
 
-![App screenshot](https://raw.githubusercontent.com/italayush63-tech/customer-segmentation/main/screenshot.png)
 
 📖Problem statement
 
